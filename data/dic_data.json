@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 06:02 UTC",
+  "generated_at": "2026-12-04 06:44 UTC",
   "catalog_size": 8508,
   "retrieved": 6007,
   "avg_completeness": 72.8,
@@ -93197,7 +93197,7 @@
       "type": "opcvm",
       "aum_eur_millions": "312",
       "source": "cardif",
-      "origin": "dic_pdf",
+      "origin": "dic_pdf_cache",
       "retrieved": true,
       "dic_url": "https://epr.amfinesoft.com/api/v1/download/CARDIF/underlying/kid/FR0012403855/lang/fr?key=QGMGiLdrUa0v5O2FCGkmIF7yhcMOJO",
       "pdf_sig": "abc9d7091883b06a",
