@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08 17:42 UTC",
+  "generated_at": "2026-12-09 19:50 UTC",
   "count": 0,
-  "total": 627,
+  "total": 628,
   "contracts": [
     {
       "insurer": "Cardif",
@@ -4793,6 +4793,14 @@
       "network": "790130",
       "type": "Contrat",
       "dic_url": "https://epr.amfinesoft.com/api/v1/download/CNP/product/kid/F2B-CMO-BASE-20260120-790130/lang/fr?key=xJdkzl5Bq4GWwvPKrtPRSK4a9QfrXe",
+      "retrieved": false
+    },
+    {
+      "insurer": "CNP",
+      "name": "CNP RETRAITE AVENIR",
+      "network": "790000",
+      "type": "Contrat",
+      "dic_url": "https://epr.amfinesoft.com/api/v1/download/CNP/product/kid/B7A-CMO-BASE-20240601-790000/lang/fr?key=xJdkzl5Bq4GWwvPKrtPRSK4a9QfrXe",
       "retrieved": false
     },
     {
