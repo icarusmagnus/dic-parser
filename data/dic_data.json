@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04 06:44 UTC",
+  "generated_at": "2026-12-15 00:03 UTC",
   "catalog_size": 8508,
-  "retrieved": 6007,
+  "retrieved": 6008,
   "avg_completeness": 72.8,
   "sources": {
-    "cardif": 5196,
+    "cardif": 5197,
     "vanguard": 83,
     "amundi": 552,
     "predica": 176
@@ -125539,11 +125539,25 @@
       "name": "Vital Flex Patrimoine C EUR",
       "type": "opcvm",
       "aum_eur_millions": "44",
-      "source": "",
-      "origin": "",
-      "retrieved": false,
-      "dic_url": "",
-      "pdf_sig": ""
+      "source": "cardif",
+      "origin": "dic_pdf",
+      "retrieved": true,
+      "dic_url": "https://epr.amfinesoft.com/api/v1/download/CARDIF/underlying/kid/FR001400XMB4/lang/fr?key=QGMGiLdrUa0v5O2FCGkmIF7yhcMOJO",
+      "pdf_sig": "e91b0a5b3796329c",
+      "sri": 3,
+      "rhp_years": 3.0,
+      "currency": "EUR",
+      "ongoing_costs": 2.15,
+      "entry_costs": 3.0,
+      "transaction_costs": 0.08,
+      "riy_rhp_pct": 3.42,
+      "total_cost_rhp_eur": 1032.0,
+      "scenarios": 0,
+      "completeness": 87.5,
+      "warnings": [
+        "Scénarios non détectés"
+      ],
+      "doc_date": "2026-10-30"
     },
     {
       "rank": "5670",
